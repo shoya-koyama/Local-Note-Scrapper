@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Local Note Scrapper",
+  "version": "1.0",
+  "permissions": ["sidePanel", "storage", "contextMenus", "activeTab"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  }
+}

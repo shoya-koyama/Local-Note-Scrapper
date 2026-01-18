@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Local Scrapper</title>
+  <style>
+    body { padding: 10px; font-family: sans-serif; }
+    textarea { width: 100%; height: 100px; }
+    button { margin-top: 10px; width: 100%; cursor: pointer; }
+    #status { margin-top: 10px; font-size: 0.8em; color: green; }
+  </style>
+</head>
+<body>
+  <h3>Webスクラップ保存</h3>
+  <button id="select-folder">📂 保存先フォルダを選択</button>
+  <p id="folder-name">フォルダが選択されていません</p>
+  
+  <hr>
+  
+  <textarea id="note-input" placeholder="ここにメモを入力..."></textarea>
+  <button id="save-btn">📄 ファイルとして保存</button>
+  <div id="status"></div>
+
+  <script src="sidepanel.js"></script>
+</body>
+</html>
